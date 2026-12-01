@@ -1,22 +1,118 @@
 {
- "generated": "2026-11-30T09:00:16",
- "count": 2,
+ "generated": "2026-12-01T09:00:18",
+ "count": 18,
  "items": [
   {
    "month": "2026-10",
    "source": "DBS Multiplier (bank)",
-   "days": 23,
+   "days": 24,
    "status": "overdue"
   },
   {
    "month": "2026-10",
    "source": "Maybank Broker cash (Premier 1 share trading)",
-   "days": 23,
+   "days": 24,
    "status": "overdue"
+  },
+  {
+   "month": "2026-11",
+   "source": "AdoreSys payslip",
+   "days": 0,
+   "status": "due now"
+  },
+  {
+   "month": "2026-11",
+   "source": "CIMB MY (bank)",
+   "days": 0,
+   "status": "due now"
+  },
+  {
+   "month": "2026-11",
+   "source": "CIMB SG (bank)",
+   "days": 0,
+   "status": "due now"
+  },
+  {
+   "month": "2026-11",
+   "source": "Citi PremierMiles (card)",
+   "days": 0,
+   "status": "due now"
+  },
+  {
+   "month": "2026-11",
+   "source": "DBS Altitude Visa (card)",
+   "days": 0,
+   "status": "due now"
+  },
+  {
+   "month": "2026-11",
+   "source": "DBS Multiplier (bank)",
+   "days": 0,
+   "status": "due now"
+  },
+  {
+   "month": "2026-11",
+   "source": "HLB Home-loan C/A (bank)",
+   "days": 0,
+   "status": "due now"
+  },
+  {
+   "month": "2026-11",
+   "source": "HLB PaySave (bank)",
+   "days": 0,
+   "status": "due now"
+  },
+  {
+   "month": "2026-11",
+   "source": "HLB Wise (card)",
+   "days": 0,
+   "status": "due now"
+  },
+  {
+   "month": "2026-11",
+   "source": "HLB eFixed Deposit",
+   "days": 0,
+   "status": "due now"
+  },
+  {
+   "month": "2026-11",
+   "source": "MBB Savings (bank)",
+   "days": 0,
+   "status": "due now"
+  },
+  {
+   "month": "2026-11",
+   "source": "Maybank Amex (card)",
+   "days": 0,
+   "status": "due now"
+  },
+  {
+   "month": "2026-11",
+   "source": "Maybank Broker cash (Premier 1 share trading)",
+   "days": 0,
+   "status": "due now"
+  },
+  {
+   "month": "2026-11",
+   "source": "RHB Basic C/A (bank)",
+   "days": 0,
+   "status": "due now"
+  },
+  {
+   "month": "2026-11",
+   "source": "TNG e-wallet  (one export covers a range)",
+   "days": 0,
+   "status": "due now"
+  },
+  {
+   "month": "2026-11",
+   "source": "UOB Mastercard (card)",
+   "days": 0,
+   "status": "due now"
   }
  ],
  "months": {
-  "2026-11": [
+  "2026-12": [
    {
     "source": "AdoreSys payslip",
     "state": "not_issued",
@@ -84,7 +180,7 @@
    },
    {
     "source": "PBB cards — Visa Signature + Quantum",
-    "state": "filed",
+    "state": "not_issued",
     "days": 0
    },
    {
@@ -100,6 +196,93 @@
    {
     "source": "UOB Mastercard (card)",
     "state": "not_issued",
+    "days": 0
+   }
+  ],
+  "2026-11": [
+   {
+    "source": "AdoreSys payslip",
+    "state": "missing",
+    "days": 0
+   },
+   {
+    "source": "CIMB MY (bank)",
+    "state": "missing",
+    "days": 0
+   },
+   {
+    "source": "CIMB SG (bank)",
+    "state": "missing",
+    "days": 0
+   },
+   {
+    "source": "Citi PremierMiles (card)",
+    "state": "missing",
+    "days": 0
+   },
+   {
+    "source": "DBS Altitude Visa (card)",
+    "state": "missing",
+    "days": 0
+   },
+   {
+    "source": "DBS Multiplier (bank)",
+    "state": "missing",
+    "days": 0
+   },
+   {
+    "source": "HLB Home-loan C/A (bank)",
+    "state": "missing",
+    "days": 0
+   },
+   {
+    "source": "HLB PaySave (bank)",
+    "state": "missing",
+    "days": 0
+   },
+   {
+    "source": "HLB Wise (card)",
+    "state": "missing",
+    "days": 0
+   },
+   {
+    "source": "HLB eFixed Deposit",
+    "state": "missing",
+    "days": 0
+   },
+   {
+    "source": "MBB Savings (bank)",
+    "state": "missing",
+    "days": 0
+   },
+   {
+    "source": "Maybank Amex (card)",
+    "state": "missing",
+    "days": 0
+   },
+   {
+    "source": "Maybank Broker cash (Premier 1 share trading)",
+    "state": "missing",
+    "days": 0
+   },
+   {
+    "source": "PBB cards — Visa Signature + Quantum",
+    "state": "filed",
+    "days": 0
+   },
+   {
+    "source": "RHB Basic C/A (bank)",
+    "state": "missing",
+    "days": 0
+   },
+   {
+    "source": "TNG e-wallet  (one export covers a range)",
+    "state": "missing",
+    "days": 0
+   },
+   {
+    "source": "UOB Mastercard (card)",
+    "state": "missing",
     "days": 0
    }
   ],
@@ -132,7 +315,7 @@
    {
     "source": "DBS Multiplier (bank)",
     "state": "overdue",
-    "days": 23
+    "days": 24
    },
    {
     "source": "HLB Home-loan C/A (bank)",
@@ -167,7 +350,7 @@
    {
     "source": "Maybank Broker cash (Premier 1 share trading)",
     "state": "overdue",
-    "days": 23
+    "days": 24
    },
    {
     "source": "PBB cards — Visa Signature + Quantum",
