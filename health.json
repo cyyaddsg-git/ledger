@@ -1,9 +1,9 @@
 {
- "date": "2026-12-02",
- "ran_at": "2026-12-02T09:00:30+08:00",
+ "date": "2026-12-03",
+ "ran_at": "2026-12-03T09:00:32+08:00",
  "ok": false,
  "passed": 48,
  "total": 49,
  "gmail_ok": true,
- "fail_days": 17
+ "fail_days": 18
 }
