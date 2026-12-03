@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-02T09:00:26",
+ "generated": "2026-12-03T09:00:28",
  "count": 18,
  "items": [
   {
    "month": "2026-10",
    "source": "DBS Multiplier (bank)",
-   "days": 25,
+   "days": 26,
    "status": "overdue"
   },
   {
    "month": "2026-10",
    "source": "Maybank Broker cash (Premier 1 share trading)",
-   "days": 25,
+   "days": 26,
    "status": "overdue"
   },
   {
@@ -315,7 +315,7 @@
    {
     "source": "DBS Multiplier (bank)",
     "state": "overdue",
-    "days": 25
+    "days": 26
    },
    {
     "source": "HLB Home-loan C/A (bank)",
@@ -350,7 +350,7 @@
    {
     "source": "Maybank Broker cash (Premier 1 share trading)",
     "state": "overdue",
-    "days": 25
+    "days": 26
    },
    {
     "source": "PBB cards — Visa Signature + Quantum",
