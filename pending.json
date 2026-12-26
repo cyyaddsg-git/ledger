@@ -1,19 +1,7 @@
 {
- "generated": "2026-12-26T09:00:12",
- "count": 16,
+ "generated": "2026-12-26T12:09:17",
+ "count": 11,
  "items": [
-  {
-   "month": "2026-10",
-   "source": "DBS Multiplier (bank)",
-   "days": 49,
-   "status": "overdue"
-  },
-  {
-   "month": "2026-10",
-   "source": "Maybank Broker cash (Premier 1 share trading)",
-   "days": 49,
-   "status": "overdue"
-  },
   {
    "month": "2026-11",
    "source": "CIMB MY (bank)",
@@ -29,18 +17,6 @@
   {
    "month": "2026-11",
    "source": "Citi PremierMiles (card)",
-   "days": 19,
-   "status": "overdue"
-  },
-  {
-   "month": "2026-11",
-   "source": "DBS Altitude Visa (card)",
-   "days": 19,
-   "status": "overdue"
-  },
-  {
-   "month": "2026-11",
-   "source": "DBS Multiplier (bank)",
    "days": 19,
    "status": "overdue"
   },
@@ -76,12 +52,6 @@
   },
   {
    "month": "2026-11",
-   "source": "Maybank Broker cash (Premier 1 share trading)",
-   "days": 19,
-   "status": "overdue"
-  },
-  {
-   "month": "2026-11",
    "source": "RHB Basic C/A (bank)",
    "days": 19,
    "status": "overdue"
@@ -108,7 +78,7 @@
    },
    {
     "source": "CIMB MY (bank)",
-    "state": "filed",
+    "state": "not_issued",
     "days": 0
    },
    {
@@ -123,7 +93,7 @@
    },
    {
     "source": "DBS Altitude Visa (card)",
-    "state": "not_issued",
+    "state": "filed",
     "days": 0
    },
    {
@@ -183,7 +153,7 @@
    },
    {
     "source": "UOB Mastercard (card)",
-    "state": "not_issued",
+    "state": "filed",
     "days": 0
    }
   ],
@@ -210,13 +180,13 @@
    },
    {
     "source": "DBS Altitude Visa (card)",
-    "state": "overdue",
-    "days": 19
+    "state": "filed",
+    "days": 0
    },
    {
     "source": "DBS Multiplier (bank)",
-    "state": "overdue",
-    "days": 19
+    "state": "filed",
+    "days": 0
    },
    {
     "source": "HLB Home-loan C/A (bank)",
@@ -250,8 +220,8 @@
    },
    {
     "source": "Maybank Broker cash (Premier 1 share trading)",
-    "state": "overdue",
-    "days": 19
+    "state": "filed",
+    "days": 0
    },
    {
     "source": "PBB cards — Visa Signature + Quantum",
@@ -302,8 +272,8 @@
    },
    {
     "source": "DBS Multiplier (bank)",
-    "state": "overdue",
-    "days": 49
+    "state": "filed",
+    "days": 0
    },
    {
     "source": "HLB Home-loan C/A (bank)",
@@ -337,8 +307,8 @@
    },
    {
     "source": "Maybank Broker cash (Premier 1 share trading)",
-    "state": "overdue",
-    "days": 49
+    "state": "filed",
+    "days": 0
    },
    {
     "source": "PBB cards — Visa Signature + Quantum",
