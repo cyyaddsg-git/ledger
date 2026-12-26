@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T12:09:17",
- "count": 11,
+ "generated": "2026-12-26T12:23:36",
+ "count": 10,
  "items": [
   {
    "month": "2026-11",
@@ -53,12 +53,6 @@
   {
    "month": "2026-11",
    "source": "RHB Basic C/A (bank)",
-   "days": 19,
-   "status": "overdue"
-  },
-  {
-   "month": "2026-11",
-   "source": "TNG e-wallet  (one export covers a range)",
    "days": 19,
    "status": "overdue"
   },
@@ -235,8 +229,8 @@
    },
    {
     "source": "TNG e-wallet  (one export covers a range)",
-    "state": "overdue",
-    "days": 19
+    "state": "filed",
+    "days": 0
    },
    {
     "source": "UOB Mastercard (card)",
