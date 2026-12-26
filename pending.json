@@ -1,68 +1,7 @@
 {
- "generated": "2026-12-26T12:23:36",
- "count": 10,
- "items": [
-  {
-   "month": "2026-11",
-   "source": "CIMB MY (bank)",
-   "days": 19,
-   "status": "overdue"
-  },
-  {
-   "month": "2026-11",
-   "source": "CIMB SG (bank)",
-   "days": 19,
-   "status": "overdue"
-  },
-  {
-   "month": "2026-11",
-   "source": "Citi PremierMiles (card)",
-   "days": 19,
-   "status": "overdue"
-  },
-  {
-   "month": "2026-11",
-   "source": "HLB Home-loan C/A (bank)",
-   "days": 19,
-   "status": "overdue"
-  },
-  {
-   "month": "2026-11",
-   "source": "HLB PaySave (bank)",
-   "days": 19,
-   "status": "overdue"
-  },
-  {
-   "month": "2026-11",
-   "source": "HLB Wise (card)",
-   "days": 19,
-   "status": "overdue"
-  },
-  {
-   "month": "2026-11",
-   "source": "HLB eFixed Deposit",
-   "days": 19,
-   "status": "overdue"
-  },
-  {
-   "month": "2026-11",
-   "source": "Maybank Amex (card)",
-   "days": 19,
-   "status": "overdue"
-  },
-  {
-   "month": "2026-11",
-   "source": "RHB Basic C/A (bank)",
-   "days": 19,
-   "status": "overdue"
-  },
-  {
-   "month": "2026-11",
-   "source": "UOB Mastercard (card)",
-   "days": 19,
-   "status": "overdue"
-  }
- ],
+ "generated": "2026-12-26T13:21:33",
+ "count": 0,
+ "items": [],
  "months": {
   "2026-12": [
    {
@@ -72,7 +11,7 @@
    },
    {
     "source": "CIMB MY (bank)",
-    "state": "not_issued",
+    "state": "filed",
     "days": 0
    },
    {
@@ -97,17 +36,17 @@
    },
    {
     "source": "HLB Home-loan C/A (bank)",
-    "state": "not_issued",
+    "state": "filed",
     "days": 0
    },
    {
     "source": "HLB PaySave (bank)",
-    "state": "not_issued",
+    "state": "filed",
     "days": 0
    },
    {
     "source": "HLB Wise (card)",
-    "state": "not_issued",
+    "state": "filed",
     "days": 0
    },
    {
@@ -137,7 +76,7 @@
    },
    {
     "source": "RHB Basic C/A (bank)",
-    "state": "not_issued",
+    "state": "filed",
     "days": 0
    },
    {
@@ -159,18 +98,18 @@
    },
    {
     "source": "CIMB MY (bank)",
-    "state": "overdue",
-    "days": 19
+    "state": "filed",
+    "days": 0
    },
    {
     "source": "CIMB SG (bank)",
-    "state": "overdue",
-    "days": 19
+    "state": "filed",
+    "days": 0
    },
    {
     "source": "Citi PremierMiles (card)",
-    "state": "overdue",
-    "days": 19
+    "state": "filed",
+    "days": 0
    },
    {
     "source": "DBS Altitude Visa (card)",
@@ -184,23 +123,23 @@
    },
    {
     "source": "HLB Home-loan C/A (bank)",
-    "state": "overdue",
-    "days": 19
+    "state": "filed",
+    "days": 0
    },
    {
     "source": "HLB PaySave (bank)",
-    "state": "overdue",
-    "days": 19
+    "state": "filed",
+    "days": 0
    },
    {
     "source": "HLB Wise (card)",
-    "state": "overdue",
-    "days": 19
+    "state": "filed",
+    "days": 0
    },
    {
     "source": "HLB eFixed Deposit",
-    "state": "overdue",
-    "days": 19
+    "state": "filed",
+    "days": 0
    },
    {
     "source": "MBB Savings (bank)",
@@ -209,8 +148,8 @@
    },
    {
     "source": "Maybank Amex (card)",
-    "state": "overdue",
-    "days": 19
+    "state": "provided",
+    "days": 0
    },
    {
     "source": "Maybank Broker cash (Premier 1 share trading)",
@@ -224,8 +163,8 @@
    },
    {
     "source": "RHB Basic C/A (bank)",
-    "state": "overdue",
-    "days": 19
+    "state": "filed",
+    "days": 0
    },
    {
     "source": "TNG e-wallet  (one export covers a range)",
@@ -234,8 +173,8 @@
    },
    {
     "source": "UOB Mastercard (card)",
-    "state": "overdue",
-    "days": 19
+    "state": "filed",
+    "days": 0
    }
   ],
   "2026-10": [
