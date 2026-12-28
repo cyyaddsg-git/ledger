@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-27T09:03:07",
+ "generated": "2026-12-28T09:00:12",
  "count": 1,
  "items": [
   {
    "month": "2026-12",
    "source": "Citi PremierMiles (card)",
-   "days": 5,
+   "days": 6,
    "status": "overdue"
   }
  ],
@@ -29,7 +29,7 @@
    {
     "source": "Citi PremierMiles (card)",
     "state": "overdue",
-    "days": 5
+    "days": 6
    },
    {
     "source": "DBS Altitude Visa (card)",
