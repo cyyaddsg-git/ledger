@@ -1,12 +1,18 @@
 {
- "generated": "2026-12-28T09:00:12",
- "count": 1,
+ "generated": "2026-12-29T10:04:14",
+ "count": 2,
  "items": [
   {
    "month": "2026-12",
    "source": "Citi PremierMiles (card)",
-   "days": 6,
+   "days": 7,
    "status": "overdue"
+  },
+  {
+   "month": "2026-12",
+   "source": "Maybank Amex (card)",
+   "days": 0,
+   "status": "due now"
   }
  ],
  "months": {
@@ -29,7 +35,7 @@
    {
     "source": "Citi PremierMiles (card)",
     "state": "overdue",
-    "days": 6
+    "days": 7
    },
    {
     "source": "DBS Altitude Visa (card)",
@@ -68,7 +74,7 @@
    },
    {
     "source": "Maybank Amex (card)",
-    "state": "not_issued",
+    "state": "missing",
     "days": 0
    },
    {
